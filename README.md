@@ -1,28 +1,32 @@
-<p align="center"><img src="docs/images/kea-128.png" width="96" alt="KeaClip kea"></p>
+![A kea finds the loud bits in your stream](docs/images/github-banner.png)
 
-<h1 align="center">KeaClip</h1>
+# KeaClip
 
-<p align="center"><b>Save it. Trim it. Share it.</b><br>
-A free Windows app for saving videos and audio you're allowed to keep, cutting out the good part and sending it to someone: paste it straight into Discord, or drop any files or a folder on it for one encrypted link.<br>
-No ads, no account, no tracking.</p>
+A free Windows app for cutting clips out of long recordings. Open a stream or a game recording and KeaClip goes through all of it, then marks the three loudest 15 seconds. Pick one, make it vertical, and it's ready for Shorts, TikTok or Reels.
 
-<p align="center"><a href="https://github.com/Langkurst/KeaClip/releases/latest"><b>Download for Windows</b></a> · <a href="https://langkurst.github.io/KeaClip/">Website</a> · <a href="https://ko-fi.com/keaclip">Support on Ko-fi</a></p>
+The recording stays on your PC. There's no account and no watermark.
 
-![KeaClip: paste a link, keep the good part, fit it for Discord, then copy the clip and paste it into the chat](docs/images/keaclip-demo.gif)
+**It listens for volume, nothing else.** It will miss a good moment that was quiet, and it will mark a loud menu. You choose which marks to keep.
+
+**[Download for Windows](https://github.com/Langkurst/KeaClip/releases/latest)** · [Website](https://keaclip.pages.dev/) · [Tip on Ko-fi](https://ko-fi.com/keaclip)
+
+![The KeaClip editor with a three-hour recording open. Three orange dots on the timeline mark the loudest moments, and the loudest one is selected.](docs/images/github-editor.png)
 
 ## What it does
 
-- **Save** video or audio from a link: pick Video + audio, Audio only, Video only or a full Archive, choose quality and format, or just press Download. Playlists let you pick which videos you want, and **Just part of it** saves only the bit you need (say 0:45 to 1:20 of a long stream) without downloading the rest; a link that points to a moment (`?t=1m30s`) sets it for you.
-- **Queue** as many as you like. Downloads keep going while you use the rest of the app, can be paused and retried, and your queue is still there after a restart.
-- **Trim** any video or audio file: drag the orange handles, or press **Loudest 15 s** to jump straight to the action (or Last 30 s for a replay's ending), then export just that part. Make it **vertical 9:16** for TikTok, Shorts and Reels, or **louder** with one switch. Pull out the sound as MP3, fade in and out, make a short soundboard clip, or export the selection as a **GIF**.
+- **Find the loud bits**: press **Loudest 15 s** and the loudest 15 seconds are selected. Press it again for the second, then the third. **Last 15 s**, **Last 30 s** and **Last 60 s** keep just the ending, where a replay's best moment often is.
+- **Make a Short**: **Make it a Short** sets the clip to vertical 9:16, turns the sound up and picks the loudest 15 seconds of a long recording. Slide the frame to choose what stays in the picture.
+- **Trim** any video or audio file by dragging the orange handles. You can also make it square, fade the sound in and out, pull it out as MP3, make a short soundboard clip, or export the selection as a **GIF**.
 - **Fit it for Discord** in one click: Discord (10 MB), Email (25 MB), Nitro Basic (50 MB) or Nitro (500 MB) aims the clip just under that size. Then press **Copy clip** and paste it straight into the chat with Ctrl+V, or drag it in.
 - **Your game clips** are waiting when you open the Editor: new recordings from Xbox Game Bar, AMD ReLive, NVIDIA and OBS show up ready to trim.
+- **Save** video or audio from a link: pick Video + audio, Audio only, Video only or a full Archive, choose quality and format, or just press Download. Playlists let you pick which videos you want, and **Just part of it** saves only the bit you need (say 0:45 to 1:20 of a long stream) without downloading the rest; a link that points to a moment (`?t=1m30s`) sets it for you.
+- **Queue** as many as you like. Downloads keep going while you use the rest of the app, can be paused and retried, and your queue is still there after a restart.
 - **Share** with an encrypted [file.kiwi](https://file.kiwi) link. Sharing uses the [file.kiwi API](https://file.kiwi/api): the file is encrypted on your PC before it uploads, and the link expires on its own. Drag any other files or a whole folder onto KeaClip to send them with one link too (several items go as one .zip, made for you).
 - **Keep** everything in your Library to open, edit or share again later. Removing a record never deletes the file.
 
-| Trim and export | Your library |
-| --- | --- |
-| ![The editor with the trim timeline](docs/images/editor-dark.png) | ![The library in the light theme](docs/images/library-light.png) |
+![Choosing a vertical shape in KeaClip. A green frame shows the part of the picture that stays.](docs/images/github-vertical.png)
+
+The game in the pictures isn't real. I made it, so nobody else's footage is in here.
 
 ## Get it
 
@@ -60,9 +64,9 @@ KeaClip isn't affiliated with or endorsed by YouTube, Discord, file.kiwi or any 
 
 ## Support
 
-KeaClip is free and always will be. If it saved you some time, you can [shout me a coffee on Ko-fi](https://ko-fi.com/keaclip). It helps me keep making it better.
+Everything in KeaClip today is free and stays free. If I add bigger features later, some of those may cost money. If it saved you an evening of scrubbing through a recording, you can [tip me on Ko-fi](https://ko-fi.com/keaclip).
 
-Found a bug or want something added? Open an issue, or email [keaclip@proton.me](mailto:keaclip@proton.me).
+Found a bug or want something added? [Open an issue](https://github.com/Langkurst/KeaClip/issues).
 
 ## Code signing policy
 
